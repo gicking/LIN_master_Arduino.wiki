@@ -1,5 +1,3 @@
-# LIN Master Node Emulation
-
 This library implements a Local Interconnect Master node emulation. For an explanation of the LIN bus and protocol e.g. see [https://en.wikipedia.org/wiki/Local_Interconnect_Network](https://en.wikipedia.org/wiki/Local_Interconnect_Network).
 
 Supported functionality:

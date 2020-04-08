@@ -4,7 +4,7 @@ This library implements a Local Interconnect Master node emulation. For an expla
 
 Supported functionality:
 * [blocking and background operation](https://github.com/gicking/LIN_master_Arduino/wiki/Operation-Modes)
-* multiple, simultaneous LIN nodes with independent baudrates and protocol
+* [multiple, simultaneous LIN nodes](https://github.com/gicking/LIN_master_Arduino/wiki/Multiple-LIN) with independent baudrates and protocol
 * optional callback functions for slave response frames
 
 This library depends on the _Task Scheduler_ library for background operation, which is available via the [Arduino IDE library manager](https://github.com/gicking/LIN_master_Arduino/wiki/Library-Manager) or directly from [https://github.com/kcl93/Tasks](https://github.com/kcl93/Tasks)

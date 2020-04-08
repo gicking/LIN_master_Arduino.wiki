@@ -7,14 +7,14 @@ Supported functionality:
 * multiple, simultaneous LIN nodes with independent baudrates and protocol
 * optional callback functions for slave response frames
 
-This library depends on the _Task Scheduler_ library for background operation, which is available via the Arduino IDE library manager or directly from [https://github.com/kcl93/Tasks](https://github.com/kcl93/Tasks)
+This library depends on the _Task Scheduler_ library for background operation, which is available via the [Arduino IDE library manager](https://github.com/gicking/LIN_master_Arduino/wiki/Library-Manager) or directly from [https://github.com/kcl93/Tasks](https://github.com/kcl93/Tasks)
 
 Supported Boards (with additional LIN hardware):
 * all boards using the Atmel ATMega328 controller, e.g. Arduino Uno and Nano
 * all boards using the Atmel ATMega2560 controller, e.g. Arduino Mega
 * all boards using the Atmel SAM3X8E controller, e.g. Arduino Due
 
-As no device specific tricks are used, other boards should also work, if they are supported by the _Task Scheduler _library.
+As no device specific tricks are used, other boards should also work, if they are supported by the _Task Scheduler_ library.
 
 Have fun!
 Georg

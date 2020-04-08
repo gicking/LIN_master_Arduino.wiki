@@ -3,7 +3,7 @@
 This library implements a Local Interconnect Master node emulation. For an explanation of the LIN bus and protocol e.g. see [https://en.wikipedia.org/wiki/Local_Interconnect_Network](https://en.wikipedia.org/wiki/Local_Interconnect_Network).
 
 Supported functionality:
-* blocking and non-blocking operation
+* [blocking and background operation](https://github.com/gicking/LIN_master_Arduino/wiki/Operation-Modes)
 * multiple, simultaneous LIN nodes with independent baudrates and protocol
 * optional callback functions for slave response frames
 
